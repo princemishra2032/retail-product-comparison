@@ -1,0 +1,11 @@
+Product_ID,Product_Name,Category,Store_A_Price,Store_B_Price,Store_C_Price,Store_D_Price,Store_E_Price
+101,Laptop,Electronics,55000,54500,56000,53999,55200
+102,Smartphone,Electronics,25000,24800,25500,24500,25100
+103,Headphones,Electronics,3500,3200,3800,3100,3400
+104,Coffee Maker,Appliances,4500,4700,4200,4600,4400
+105,Microwave,Appliances,8500,8200,8900,8100,8600
+106,Running Shoes,Lifestyle,2200,2400,2100,2500,2300
+107,Backpack,Lifestyle,1500,1650,1400,1700,1550
+108,Smart Watch,Electronics,12000,11500,12500,11800,12100
+109,Desk Lamp,Furniture,1200,1100,1300,1050,1150
+110,Gaming Mouse,Electronics,2500,2300,2700,2200,2450
